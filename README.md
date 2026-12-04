@@ -47,7 +47,6 @@ working on: asir-wiki & hacking labs
 |:----:|:-------|:------|------:|:------------|
 | 🥇 `1ST` | [**S7GHOST**](https://github.com/s7mu/s7ghost) | `JavaScript` · `Cybersecurity` | `0004` 🌟 | Instant transfer. Zero trace. Ephemeral in-memory text, note & code bridge between devices. |
 | 🥈 `2ND` | [**DOCKERLABS-WRITEUPS**](https://github.com/s7mu/dockerlabs-writeups) | `Python` · `Linux` | `0001` 🌟 | Writeups de máquinas realizadas en DockerLabs |
-| 🥉 `3RD` | [**ASIR-WIKI**](https://github.com/s7mu/asir-wiki) | `HTML` · `Systems` | `0000` 🌟 | — |
 
 <!-- HISCORES:END -->
 
